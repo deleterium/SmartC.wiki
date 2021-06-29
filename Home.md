@@ -54,3 +54,6 @@ If you plan to use a number many times, declare it globally and use in your code
 ## Notes
 * Run testcases to check tested operations. It shall be no failed cases in red.
 * Please report a bug if any strange behavior is found.
+
+## Next
+[[Deeper into SmartC]]
