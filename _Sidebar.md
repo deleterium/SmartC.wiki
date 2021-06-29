@@ -1,6 +1,6 @@
 * [Home](./)
 * [Deeper into SmartC](./Deeper-into-SmartC)
-* [Functions repository](Functions-repository)
 * [Learning with examples](./Learning-with-examples)
+* [Functions repository](Functions-repository)
 * [Comprehensive example](./Comprehensive-example)
 * [SmartC object structure](./SmartC-object-structure)
