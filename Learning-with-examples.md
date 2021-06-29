@@ -15,6 +15,9 @@ while (1) {
     sleep 1;
 }
 ```
+
+## Next
+[[Functions repository]]
 * This contract has no functions, API and no variable declared.
 * Macro `#pragma` can set some specific behaviour of compiler, in this case it will set compiler to use only one auxiliary variable (they act as registers for operations). Default value is 5, but here we will use the minimum allowed.
 * Only one global statement, `while (1)` is used to make an infinite loop.
