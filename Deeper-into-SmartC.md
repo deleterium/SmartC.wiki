@@ -46,4 +46,4 @@ Tokens are divided in groups and later on checked if their combinations are synt
 If you plan to learn, inspect or modify the source, read section [[SmartC object structure]].
 
 ### Next
-[[Functions repository]]
+[[Learning with examples]]
