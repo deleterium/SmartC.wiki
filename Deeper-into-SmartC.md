@@ -43,5 +43,7 @@ Tokens are divided in groups and later on checked if their combinations are synt
 | Member | `.`    `->` | Used to select a struct member. |
 
 ### Internal object structure
-TO BE UPDATED!!!
-(If you plan to learn, inspect or modify the source, read the [Big_AST.md](https://github.com/deleterium/SmartC/blob/main/Big_AST.md) file, where object structure is described.)
+If you plan to learn, inspect or modify the source, read section [[SmartC object structure]].
+
+### Next
+[[Functions repository]]
